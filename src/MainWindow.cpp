@@ -165,7 +165,7 @@ void MainWindow::refreshStats()
     const int fps = m_canvas->fps();
     const bool paused = m_canvas->simulation().isPaused();
     m_statsLabel->setText(
-        QStringLiteral("Ticks/s: %1 %2")
+        QStringLiteral("Ticks/s: %1")
             .arg(fps));
 }
 

@@ -11,8 +11,8 @@
 class Simulation
 {
 public:
-    static constexpr int Width = 900;
-    static constexpr int Height = 480;
+    static constexpr int Width = 1000;
+    static constexpr int Height = 500;
     static constexpr int ExplosionRadius = 6;
 
     Simulation();
