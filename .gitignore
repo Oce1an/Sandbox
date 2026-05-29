@@ -1,0 +1,11 @@
+build/
+cmake-build-*/
+*.user
+*.autosave
+CMakeCache.txt
+CMakeFiles/
+Makefile
+*.exe
+*.o
+*.obj
+.vs/
